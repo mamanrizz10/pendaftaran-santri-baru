@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import ChatWidget from "./components/ChatWidget";
 
 export default function Home() {
   const [formData, setFormData] = useState({
@@ -55,7 +56,9 @@ Mohon informasi lebih lanjut mengenai proses pendaftaran. Terima kasih.`;
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-green-50 to-white">
+    <>
+      <ChatWidget />
+      <div className="min-h-screen bg-gradient-to-b from-green-50 to-white">
       {/* Header */}
       <header className="bg-primary text-white shadow-lg">
         <div className="container mx-auto px-4 py-6">
@@ -534,5 +537,6 @@ Mohon informasi lebih lanjut mengenai proses pendaftaran. Terima kasih.`;
         </div>
       </footer>
     </div>
+    </>
   );
 }
