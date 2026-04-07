@@ -22,10 +22,11 @@ export default function ChatWidget() {
     scrollToBottom();
   }, [messages]);
 
-  const sendMessage = async () => {
-    if (!input.trim() || loading) return;
+  const sendMessage = async (overrideInput?: string) => {
+    const text = overrideInput ?? input;
+    if (!text.trim() || loading) return;
 
-    const userMessage: Message = { role: 'user', content: input };
+    const userMessage: Message = { role: 'user', content: text };
     const newMessages = [...messages, userMessage];
     setMessages(newMessages);
     setInput('');
@@ -39,7 +40,7 @@ export default function ChatWidget() {
       });
 
       const data = await response.json();
-      
+
       if (data.error) {
         setMessages([...newMessages, { role: 'assistant', content: `Maaf, terjadi kesalahan: ${data.error}` }]);
       } else {
@@ -54,7 +55,6 @@ export default function ChatWidget() {
 
   const quickQuestions = [
     "Apa saja fasilitas yang tersedia?",
-    "Berapa biaya pendaftaran?",
     "Bagaimana cara mendaftar?",
     "Apa program unggulan ponpes?"
   ];
@@ -147,9 +147,7 @@ export default function ChatWidget() {
                   {quickQuestions.map((question, idx) => (
                     <button
                       key={idx}
-                      onClick={() => {
-                        setInput(question);
-                      }}
+                      onClick={() => sendMessage(question)}
                       className="block w-full text-left text-sm bg-white hover:bg-primary hover:text-white text-gray-700 px-4 py-2 rounded-lg border border-gray-200 transition-all duration-200 shadow-sm hover:shadow-md"
                     >
                       {question}
@@ -205,13 +203,13 @@ export default function ChatWidget() {
                 type="text"
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                onKeyPress={(e) => e.key === 'Enter' && !loading && sendMessage()}
+                onKeyDown={(e) => e.key === 'Enter' && !loading && sendMessage()}
                 placeholder="Ketik pertanyaan Anda..."
                 className="flex-1 px-4 py-3 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent text-sm"
                 disabled={loading}
               />
               <button
-                onClick={sendMessage}
+                onClick={() => sendMessage()}
                 disabled={loading || !input.trim()}
                 className="bg-gradient-to-br from-primary to-green-700 hover:from-green-700 hover:to-primary text-white rounded-full p-3 disabled:bg-gray-300 disabled:cursor-not-allowed transition-all duration-200 shadow-lg hover:shadow-xl transform hover:scale-105 disabled:transform-none"
               >

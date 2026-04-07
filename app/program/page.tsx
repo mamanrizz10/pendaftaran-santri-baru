@@ -9,13 +9,13 @@ export const metadata = {
 const jadwal = [
   { waktu: '04.00', kegiatan: 'Sholat Subuh Berjamaah & Tahfidz', icon: '🌙' },
   { waktu: '06.00', kegiatan: 'Olahraga & Persiapan Sekolah', icon: '⚽' },
-  { waktu: '07.00', kegiatan: 'Kegiatan Belajar Mengajar', icon: '📖' },
+  { waktu: '07.30', kegiatan: 'Kegiatan Belajar Mengajar', icon: '📖' },
   { waktu: '12.00', kegiatan: 'Sholat Dzuhur & Makan Siang', icon: '🕛' },
   { waktu: '13.00', kegiatan: 'KBM Sesi 2', icon: '✏️' },
   { waktu: '15.30', kegiatan: 'Sholat Ashar & Kajian Sore', icon: '🕌' },
   { waktu: '18.00', kegiatan: 'Sholat Maghrib & Mengaji', icon: '📿' },
   { waktu: '19.30', kegiatan: 'Sholat Isya & Belajar Malam', icon: '🌟' },
-  { waktu: '21.30', kegiatan: 'Istirahat', icon: '😴' },
+  { waktu: '22.00', kegiatan: 'Istirahat', icon: '😴' },
 ];
 
 export default function ProgramPage() {
@@ -60,10 +60,10 @@ export default function ProgramPage() {
                 </p>
                 <div className="space-y-3 mb-6">
                   {[
-                    { title: 'Program Tahfidz Intensif', desc: 'Target hafalan 3-5 juz selama 3 tahun' },
+                    { title: 'Kurikulum Nasional', desc: 'Sesuai standar Kemendikbud & Kemenag' },
                     { title: 'Bahasa Arab & Inggris', desc: 'Komunikasi aktif sehari-hari' },
                     { title: 'Pengembangan Karakter', desc: 'Pembinaan akhlak dan kepemimpinan' },
-                    { title: 'Kurikulum Nasional', desc: 'Sesuai standar Kemendikbud & Kemenag' },
+                    { title: 'Ekstrakurikuler Lengkap', desc: 'Olahraga, seni, dan organisasi' },
                   ].map((item, i) => (
                     <div key={i} className="flex items-start gap-3 p-3 bg-white rounded-lg shadow-sm">
                       <span className="text-primary font-bold flex-shrink-0">✓</span>

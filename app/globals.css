@@ -60,7 +60,7 @@
   100% { background-position: 200% center; }
 }
 .shimmer-text {
-  background: linear-gradient(90deg, #059669, #34d399, #059669);
+  background: linear-gradient(90deg, #facc15, #fde68a, #facc15);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;

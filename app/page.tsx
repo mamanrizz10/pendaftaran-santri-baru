@@ -13,14 +13,14 @@ export default function Home() {
             ✨ Kuota Terbatas - Daftar Sekarang!
           </div>
           <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-            Ponpes Assalam Kubar<br />
-            <span className="shimmer-text">Istiqomah Ibadah Hidup Berkah</span>
+            PONPES ASSALAM<br />
+            <span className="shimmer-text">ARYA KEMUNING KUTAI BARAT</span>
           </h1>
           <p className="text-xl mb-4 text-green-50 max-w-3xl mx-auto">
-            Bergabunglah dengan ribuan alumni sukses yang telah menimba ilmu di Ponpes Assalam Kubar
+            Pendaftaran Santri Baru Tahun Ajaran 2026/2027 telah dibuka. Awali langkah ananda menuju keberkahan ilmu dan kemuliaan akhlak bersama kami.
           </p>
           <p className="text-lg text-green-100 mb-10">
-            📍 Pondok Pesantren Assalam Kalimantan Timur | Tahun Ajaran 2026/2027
+            📍 Simpang Raya, Kec. Barong Tongkok, Kabupaten Kutai Barat, Kalimantan Timur
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -39,7 +39,92 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Persyaratan Pendaftaran */}
+      <section className="py-20 bg-gradient-to-b from-gray-50 to-white">
+        <div className="container mx-auto px-4 max-w-4xl">
+          <ScrollReveal>
+            <div className="text-center mb-12">
+              <div className="inline-block bg-primary/10 text-primary px-5 py-2 rounded-full text-sm font-semibold mb-4">
+                📋 Informasi Pendaftaran
+              </div>
+              <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-3">Persyaratan Pendaftaran</h2>
+              <p className="text-gray-600">Siapkan dokumen berikut sebelum mendaftar</p>
+            </div>
+          </ScrollReveal>
 
+          <div className="grid md:grid-cols-2 gap-8 items-center">
+            <ScrollReveal direction="left">
+              <div className="bg-white rounded-2xl shadow-xl border border-green-100 overflow-hidden">
+                <div className="bg-gradient-to-r from-primary to-secondary px-6 py-4">
+                  <h3 className="text-white font-bold text-lg flex items-center gap-2">
+                    📄 Dokumen yang Diperlukan
+                  </h3>
+                </div>
+                <div className="p-6 space-y-3">
+                  {[
+                    { doc: 'Fotocopy Kartu Keluarga (KK)', opsional: false },
+                    { doc: 'Fotocopy Akta Kelahiran', opsional: false },
+                    { doc: 'Fotocopy Ijazah/SKHUN terakhir', opsional: false },
+                    { doc: 'Pas foto 3x4 (3 lembar)', opsional: false },
+                    { doc: 'Surat keterangan sehat dari dokter', opsional: true },
+                  ].map((item, i) => (
+                    <div key={i} className="flex items-center gap-3 p-3 rounded-xl hover:bg-green-50 transition-colors">
+                      <div className={`w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 shadow-sm ${item.opsional ? 'bg-yellow-100' : 'bg-green-100'}`}>
+                        <span className={`text-sm font-bold ${item.opsional ? 'text-yellow-600' : 'text-primary'}`}>✓</span>
+                      </div>
+                      <span className="text-gray-700 text-sm flex-1">{item.doc}</span>
+                      {item.opsional && (
+                        <span className="text-xs bg-yellow-100 text-yellow-700 px-2 py-0.5 rounded-full font-medium flex-shrink-0">opsional</span>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal direction="right">
+              <div className="space-y-4">
+                <div className="card-hover bg-white p-6 rounded-2xl shadow-lg border border-green-100">
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <span className="text-2xl">🎉</span>
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-gray-800 mb-1">Pendaftaran Gratis</h4>
+                      <p className="text-gray-600 text-sm">Tidak ada biaya administrasi pendaftaran. Proses mudah dan cepat via WhatsApp.</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="card-hover bg-white p-6 rounded-2xl shadow-lg border border-green-100">
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <span className="text-2xl">⏰</span>
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-gray-800 mb-1">Kuota Terbatas</h4>
+                      <p className="text-gray-600 text-sm">Pendaftaran ditutup saat kuota terpenuhi. Segera daftarkan putra/putri Anda!</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="card-hover bg-white p-6 rounded-2xl shadow-lg border border-green-100">
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 bg-yellow-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <span className="text-2xl">💬</span>
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-gray-800 mb-1">Proses via WhatsApp</h4>
+                      <p className="text-gray-600 text-sm">Kirim formulir dan admin kami akan segera menghubungi Anda untuk langkah selanjutnya.</p>
+                    </div>
+                  </div>
+                </div>
+                <Link href="/pendaftaran" className="glow-btn block text-center bg-primary hover:bg-green-700 text-white font-bold py-4 rounded-xl transition shadow-lg text-lg">
+                  Daftar Sekarang →
+                </Link>
+              </div>
+            </ScrollReveal>
+          </div>
+        </div>
+      </section>
 
       {/* Keunggulan */}
       <section className="py-20 bg-white">

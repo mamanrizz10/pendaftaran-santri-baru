@@ -14,7 +14,10 @@ export default function Footer() {
               <h4 className="font-bold text-xl">Ponpes Assalam Kubar</h4>
             </div>
             <p className="text-gray-400 leading-relaxed text-sm">
-              Membentuk generasi Qurani dengan akhlak mulia, ilmu yang bermanfaat, dan siap menghadapi tantangan masa depan.
+              يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ تَنْصُرُوا اللَّهَ يَنْصُرْكُمْ وَيُثَبِّتْ أَقْدَامَكُمْ
+            </p>
+            <p className="text-gray-500 leading-relaxed text-sm italic mt-1">
+              "Wahai orang-orang yang beriman! Jika kamu menolong (agama) Allah, niscaya Dia akan menolongmu dan meneguhkan kedudukanmu."
             </p>
           </div>
 
@@ -41,7 +44,7 @@ export default function Footer() {
             <h4 className="font-bold text-lg mb-4 text-green-400">Hubungi Kami</h4>
             <ul className="space-y-3 text-gray-400 text-sm">
               <li className="flex items-start gap-2">
-                <span>📍</span><span>Kalimantan Barat, Indonesia</span>
+                <span>📍</span><span>Simpang Raya, Kec. Barong Tongkok, Kabupaten Kutai Barat, Kalimantan Timur</span>
               </li>
               <li className="flex items-start gap-2">
                 <span>📞</span><span>+62 857-5137-9112</span>
@@ -58,7 +61,7 @@ export default function Footer() {
 
         <div className="border-t border-gray-800 pt-6 text-center">
           <p className="text-gray-500 text-sm">
-            &copy; 2026 Pondok Pesantren Assalam Kalimantan Barat. All rights reserved.
+            &copy; 2026 Pondok Pesantren Assalam Kutai Barat. All rights reserved.
           </p>
           <p className="text-gray-600 text-xs mt-1">Investasi terbaik adalah investasi untuk akhirat 🤲</p>
         </div>

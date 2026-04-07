@@ -7,9 +7,9 @@ import { usePathname } from 'next/navigation';
 
 const navLinks = [
   { href: '/', label: 'Beranda' },
+  { href: '/profil', label: 'Profil' },
   { href: '/program', label: 'Program' },
   { href: '/fasilitas', label: 'Fasilitas' },
-  { href: '/pendaftaran', label: 'Pendaftaran' },
   { href: '/kontak', label: 'Kontak' },
 ];
 
@@ -47,9 +47,13 @@ export default function Navbar() {
           ))}
           <Link
             href="/pendaftaran"
-            className="ml-2 bg-yellow-400 hover:bg-yellow-500 text-gray-900 px-5 py-2 rounded-full font-bold text-sm transition shadow"
+            className={`ml-1 px-5 py-2 rounded-full font-bold text-sm transition shadow ${
+              pathname === '/pendaftaran'
+                ? 'bg-yellow-500 text-gray-900'
+                : 'bg-yellow-400 hover:bg-yellow-500 text-gray-900'
+            }`}
           >
-            Daftar Sekarang
+            Pendaftaran
           </Link>
         </nav>
 

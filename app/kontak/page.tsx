@@ -39,7 +39,7 @@ export default function KontakPage() {
 
           <div className="grid md:grid-cols-2 gap-6 mb-12">
             {[
-              { icon: '📍', title: 'Alamat', lines: ['Pondok Pesantren Assalam', 'Kalimantan Barat, Indonesia'], dir: 'left' },
+              { icon: '📍', title: 'Alamat', lines: ['Pondok Pesantren Assalam', 'Simpang Raya, Kec. Barong Tongkok, Kabupaten Kutai Barat, Kalimantan Timur'], dir: 'left' },
               { icon: '📞', title: 'Telepon', lines: ['+62 857-5137-9112', 'Senin–Jumat: 08.00–16.00'], dir: 'right' },
               { icon: '💬', title: 'WhatsApp', lines: ['+62 857-5137-9112', 'Respon cepat via chat'], dir: 'left' },
               { icon: '⏰', title: 'Jam Layanan', lines: ['Senin–Jumat: 08.00–16.00', 'Sabtu: 08.00–12.00'], dir: 'right' },
